@@ -1,0 +1,60 @@
+/**
+ * Organization / company details shown across the public site
+ * (header contact bar, footer, contact page, structured metadata, etc).
+ *
+ * NOTE: the live values now come from the "Settings" tab of the Google Sheet
+ * (see lib/useCms.ts). This file is only the fallback / default.
+ */
+
+export const siteConfig = {
+  name: "AVR Research & Development Pvt. Ltd.",
+  shortName: "AVR",
+  tagline: "A single home for our services, our work, and the people we work with.",
+
+  logo: "/brand/logo.webp",
+  logoMark: "/brand/logo-mark.webp",
+
+  address: {
+    line1: "#F5, Ruby Apartments",
+    line2: "Opp Maitri Vanam, Pillar No-1464",
+    city: "Hyderabad",
+    full: "#F5, Ruby Apartments, Opp Maitri Vanam, Pillar No-1464, Hyderabad.",
+  },
+
+  phone: "+91 86882 04486",
+  phoneHref: "tel:+918688204486",
+
+  email: "info@avrsofttech.com",
+  emailHref: "mailto:info@avrsofttech.com",
+
+  // Top contact ribbon in the header (and the mobile menu).
+  contactBar: {
+    mobile: "7997129566",
+    mobileHref: "tel:+917997129566",
+    landline: "+91-4079643677",
+    landlineHref: "tel:+914079643677",
+    email: "avr@avrresearchanddevelopment.com",
+    emailHref: "mailto:avr@avrresearchanddevelopment.com",
+  },
+  // Footer content.
+  slogan: "Innovating Today, Empowering Tomorrow",
+  footerAddress: [
+    "#F5, Ruby Apartments",
+    "Opp Maitri Vanam",
+    "Near Pillar No. 1464",
+    "Hyderabad.",
+  ],
+  footerMobiles: [
+    { label: "7997129566", href: "tel:+917997129566" },
+    { label: "9951129566", href: "tel:+919951129566" },
+  ],
+
+  hours: "Mon - Sat: 9:30 AM - 7:00 PM",
+
+  social: {
+    facebook: "",
+    instagram: "",
+    linkedin: "",
+    twitter: "",
+  },
+} as const;
