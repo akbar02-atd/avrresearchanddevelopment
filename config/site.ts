@@ -53,8 +53,8 @@ export const siteConfig = {
 
   social: {
     facebook: "",
-    instagram: "",
-    linkedin: "",
+    instagram: "https://www.instagram.com/avrprojects",
+    linkedin: "https://www.linkedin.com/company/avr-research-and-development-private-limited/",
     twitter: "",
   },
 } as const;
